@@ -1,0 +1,40 @@
+[0.195s] Invoking command in '/home/hoa_ws/Desktop/robot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hoa_ws/Desktop/robot_ws/build/serial -- -j4 -l4
+[0.592s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.592s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.615s] [35m[1mConsolidate compiler generated dependencies of target serial[0m
+[0.776s] [ 14%] Built target gtest_main
+[0.838s] [ 28%] Built target gtest
+[0.883s] [ 57%] Built target serial
+[1.000s] [35m[1mConsolidate compiler generated dependencies of target serial-test[0m
+[1.086s] [35m[1mConsolidate compiler generated dependencies of target serial_example[0m
+[1.109s] [35m[1mConsolidate compiler generated dependencies of target serial-test-timer[0m
+[1.142s] [ 71%] Built target serial-test
+[1.269s] [ 85%] Built target serial_example
+[1.311s] [100%] Built target serial-test-timer
+[1.498s] Invoked command in '/home/hoa_ws/Desktop/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hoa_ws/Desktop/robot_ws/build/serial -- -j4 -l4
+[1.501s] Invoking command in '/home/hoa_ws/Desktop/robot_ws/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hoa_ws/Desktop/robot_ws/build/serial
+[1.537s] -- Install configuration: ""
+[1.541s] -- Execute custom install script
+[1.545s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/lib/libserial.a
+[1.549s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/include/serial/serial.h
+[1.554s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/include/serial/v8stdint.h
+[1.559s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/library_path.sh
+[1.564s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/library_path.dsv
+[1.569s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[1.570s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[1.571s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[1.572s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[1.574s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/path.sh
+[1.576s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/path.dsv
+[1.577s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.bash
+[1.579s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.sh
+[1.581s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.zsh
+[1.583s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.dsv
+[1.584s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/package.dsv
+[1.623s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/packages/serial
+[1.626s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.630s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[1.633s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[1.638s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[1.643s] -- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/package.xml
+[1.646s] Invoked command in '/home/hoa_ws/Desktop/robot_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hoa_ws/Desktop/robot_ws/build/serial

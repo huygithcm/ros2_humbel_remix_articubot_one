@@ -1,0 +1,1520 @@
+[0.000000] (-) TimerEvent: {}
+[0.001749] (articubot_one) JobQueued: {'identifier': 'articubot_one', 'dependencies': OrderedDict()}
+[0.002410] (diffdrive_arduino) JobQueued: {'identifier': 'diffdrive_arduino', 'dependencies': OrderedDict()}
+[0.002885] (rplidar_ros) JobQueued: {'identifier': 'rplidar_ros', 'dependencies': OrderedDict()}
+[0.003066] (serial) JobQueued: {'identifier': 'serial', 'dependencies': OrderedDict()}
+[0.003333] (articubot_one) JobStarted: {'identifier': 'articubot_one'}
+[0.036516] (diffdrive_arduino) JobStarted: {'identifier': 'diffdrive_arduino'}
+[0.058372] (rplidar_ros) JobStarted: {'identifier': 'rplidar_ros'}
+[0.078354] (serial) JobStarted: {'identifier': 'serial'}
+[0.099082] (-) TimerEvent: {}
+[0.107855] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'cmake'}
+[0.110509] (articubot_one) Command: {'cmd': ['/usr/bin/cmake', '/home/hoa_ws/Desktop/robot_ws/src/articubot_one', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/articubot_one'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/articubot_one', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/articubot_one'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[0.130287] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'cmake'}
+[0.136244] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '/home/hoa_ws/Desktop/robot_ws/src/diffdrive_arduino', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[0.150397] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'cmake'}
+[0.153500] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[0.184754] (serial) JobProgress: {'identifier': 'serial', 'progress': 'cmake'}
+[0.185824] (serial) Command: {'cmd': ['/usr/bin/cmake', '/home/hoa_ws/Desktop/robot_ws/src/serial', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/serial'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[0.199552] (-) TimerEvent: {}
+[0.300576] (-) TimerEvent: {}
+[0.401609] (-) TimerEvent: {}
+[0.502664] (-) TimerEvent: {}
+[0.546927] (diffdrive_arduino) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.564609] (rplidar_ros) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.603245] (-) TimerEvent: {}
+[0.619452] (articubot_one) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.641736] (serial) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.670278] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.705795] (-) TimerEvent: {}
+[0.806834] (-) TimerEvent: {}
+[0.907840] (-) TimerEvent: {}
+[1.018879] (-) TimerEvent: {}
+[1.031118] (rplidar_ros) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.059435] (articubot_one) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.069942] (rplidar_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.096420] (articubot_one) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.125132] (-) TimerEvent: {}
+[1.161490] (serial) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.213492] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.244715] (-) TimerEvent: {}
+[1.353860] (-) TimerEvent: {}
+[1.456636] (-) TimerEvent: {}
+[1.485847] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.520791] (diffdrive_arduino) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.523905] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.526746] (diffdrive_arduino) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.556834] (-) TimerEvent: {}
+[1.637729] (diffdrive_arduino) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.657327] (-) TimerEvent: {}
+[1.665579] (articubot_one) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.709311] (rplidar_ros) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.710193] (articubot_one) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.711460] (articubot_one) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.712696] (articubot_one) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.744809] (articubot_one) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.756822] (rplidar_ros) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.757596] (-) TimerEvent: {}
+[1.758988] (rplidar_ros) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.759684] (rplidar_ros) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.768844] (rplidar_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.857874] (-) TimerEvent: {}
+[1.902136] (serial) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.958660] (-) TimerEvent: {}
+[2.030909] (serial) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.035843] (serial) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.045442] (serial) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.058963] (-) TimerEvent: {}
+[2.071905] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.162648] (-) TimerEvent: {}
+[2.264237] (-) TimerEvent: {}
+[2.368899] (-) TimerEvent: {}
+[2.421328] (articubot_one) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.434257] (articubot_one) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.435431] (articubot_one) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.437336] (articubot_one) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.442305] (rplidar_ros) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.469157] (-) TimerEvent: {}
+[2.472354] (rplidar_ros) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.474272] (rplidar_ros) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.477461] (rplidar_ros) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.487906] (articubot_one) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.503158] (rplidar_ros) StdoutLine: {'line': b'-- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)\n'}
+[2.540240] (serial) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.568432] (serial) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.569184] (-) TimerEvent: {}
+[2.570504] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.571825] (serial) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.630700] (serial) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.669439] (-) TimerEvent: {}
+[2.770922] (-) TimerEvent: {}
+[2.873277] (-) TimerEvent: {}
+[2.975990] (-) TimerEvent: {}
+[3.016820] (diffdrive_arduino) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.076336] (-) TimerEvent: {}
+[3.178174] (-) TimerEvent: {}
+[3.280199] (-) TimerEvent: {}
+[3.383294] (-) TimerEvent: {}
+[3.489776] (-) TimerEvent: {}
+[3.591028] (-) TimerEvent: {}
+[3.692133] (-) TimerEvent: {}
+[3.796726] (-) TimerEvent: {}
+[3.870753] (diffdrive_arduino) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[3.897168] (-) TimerEvent: {}
+[3.933397] (articubot_one) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.941982] (serial) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.944586] (rplidar_ros) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.004376] (-) TimerEvent: {}
+[4.107591] (-) TimerEvent: {}
+[4.209236] (-) TimerEvent: {}
+[4.310899] (-) TimerEvent: {}
+[4.363288] (diffdrive_arduino) StdoutLine: {'line': b'-- Found hardware_interface: 2.52.2 (/opt/ros/humble/share/hardware_interface/cmake)\n'}
+[4.411204] (-) TimerEvent: {}
+[4.430533] (rplidar_ros) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.488812] (articubot_one) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.511502] (-) TimerEvent: {}
+[4.615456] (-) TimerEvent: {}
+[4.658482] (serial) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[4.715688] (-) TimerEvent: {}
+[4.818476] (-) TimerEvent: {}
+[4.899077] (rplidar_ros) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.916244] (articubot_one) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.918722] (-) TimerEvent: {}
+[5.024654] (-) TimerEvent: {}
+[5.035424] (serial) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[5.061735] (diffdrive_arduino) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[5.117879] (serial) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  \n'}
+[5.132660] (-) TimerEvent: {}
+[5.149554] (diffdrive_arduino) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[5.152673] (serial) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[5.177821] (serial) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[5.232890] (-) TimerEvent: {}
+[5.291131] (diffdrive_arduino) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[5.333228] (-) TimerEvent: {}
+[5.443373] (-) TimerEvent: {}
+[5.488906] (diffdrive_arduino) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.543710] (-) TimerEvent: {}
+[5.645445] (-) TimerEvent: {}
+[5.685034] (diffdrive_arduino) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.745807] (-) TimerEvent: {}
+[5.824780] (serial) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[5.825610] (serial) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[5.859498] (-) TimerEvent: {}
+[5.960371] (-) TimerEvent: {}
+[6.068272] (-) TimerEvent: {}
+[6.116685] (articubot_one) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[6.168562] (-) TimerEvent: {}
+[6.270904] (-) TimerEvent: {}
+[6.387327] (-) TimerEvent: {}
+[6.390176] (serial) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[6.402587] (serial) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.423239] (articubot_one) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[6.453951] (articubot_one) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.466881] (articubot_one) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[6.487558] (-) TimerEvent: {}
+[6.588655] (-) TimerEvent: {}
+[6.658003] (rplidar_ros) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[6.669448] (articubot_one) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.688925] (-) TimerEvent: {}
+[6.719186] (rplidar_ros) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[6.775388] (articubot_one) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.789099] (-) TimerEvent: {}
+[6.816964] (rplidar_ros) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[6.889312] (-) TimerEvent: {}
+[6.961893] (articubot_one) StdoutLine: {'line': b'-- Generating done\n'}
+[6.989594] (-) TimerEvent: {}
+[7.013742] (rplidar_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.021499] (articubot_one) StdoutLine: {'line': b'-- Build files have been written to: /home/hoa_ws/Desktop/robot_ws/build/articubot_one\n'}
+[7.043804] (articubot_one) CommandEnded: {'returncode': 0}
+[7.046761] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'build'}
+[7.066503] (articubot_one) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hoa_ws/Desktop/robot_ws/build/articubot_one', '--', '-j4', '-l4'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/articubot_one', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/articubot_one'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[7.092719] (-) TimerEvent: {}
+[7.193668] (-) TimerEvent: {}
+[7.283859] (rplidar_ros) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.293937] (-) TimerEvent: {}
+[7.395547] (-) TimerEvent: {}
+[7.432028] (serial) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.499148] (-) TimerEvent: {}
+[7.579691] (serial) StdoutLine: {'line': b'-- Generating done\n'}
+[7.601943] (-) TimerEvent: {}
+[7.616961] (articubot_one) CommandEnded: {'returncode': 0}
+[7.619280] (articubot_one) JobProgress: {'identifier': 'articubot_one', 'progress': 'install'}
+[7.702156] (-) TimerEvent: {}
+[7.708438] (serial) StdoutLine: {'line': b'-- Build files have been written to: /home/hoa_ws/Desktop/robot_ws/build/serial\n'}
+[7.728297] (articubot_one) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hoa_ws/Desktop/robot_ws/build/articubot_one'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/articubot_one', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/articubot_one'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[7.774840] (serial) CommandEnded: {'returncode': 0}
+[7.777924] (serial) JobProgress: {'identifier': 'serial', 'progress': 'build'}
+[7.778263] (serial) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hoa_ws/Desktop/robot_ws/build/serial', '--', '-j4', '-l4'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[7.780936] (articubot_one) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.797186] (articubot_one) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[7.797845] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_robot.yaml\n'}
+[7.802305] (-) TimerEvent: {}
+[7.903491] (-) TimerEvent: {}
+[7.921421] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/ball_tracker_params_sim.yaml\n'}
+[7.990823] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/drive_bot.rviz\n'}
+[8.003796] (-) TimerEvent: {}
+[8.037930] (rplidar_ros) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[8.084239] (rplidar_ros) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[8.086751] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/empty.yaml\n'}
+[8.104082] (-) TimerEvent: {}
+[8.166337] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/gaz_ros2_ctl_use_sim.yaml\n'}
+[8.204320] (-) TimerEvent: {}
+[8.273921] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/gazebo_params.yaml\n'}
+[8.304633] (-) TimerEvent: {}
+[8.362027] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/joystick.yaml\n'}
+[8.405025] (-) TimerEvent: {}
+[8.408737] (serial) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o\x1b[0m\n'}
+[8.433987] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/main.rviz\n'}
+[8.480899] (serial) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o\x1b[0m\n'}
+[8.505346] (-) TimerEvent: {}
+[8.539640] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/map.rviz\n'}
+[8.564909] (serial) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[8.605572] (-) TimerEvent: {}
+[8.699707] (serial) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[8.710917] (-) TimerEvent: {}
+[8.814434] (-) TimerEvent: {}
+[8.894709] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/mapper_params_online_async.yaml\n'}
+[8.914641] (-) TimerEvent: {}
+[9.004949] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/my_controllers.yaml\n'}
+[9.014890] (-) TimerEvent: {}
+[9.117022] (-) TimerEvent: {}
+[9.221017] (-) TimerEvent: {}
+[9.225397] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/nav2_params.yaml\n'}
+[9.321369] (-) TimerEvent: {}
+[9.357610] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/twist_mux.yaml\n'}
+[9.421580] (-) TimerEvent: {}
+[9.451325] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/config/view_bot.rviz\n'}
+[9.525103] (-) TimerEvent: {}
+[9.584713] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/camera.xacro\n'}
+[9.626706] (-) TimerEvent: {}
+[9.636720] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/depth_camera.xacro\n'}
+[9.670663] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/face.xacro\n'}
+[9.716129] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/gazebo_control.xacro\n'}
+[9.726977] (-) TimerEvent: {}
+[9.782309] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/inertial_macros.xacro\n'}
+[9.827574] (-) TimerEvent: {}
+[9.846647] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/lidar.xacro\n'}
+[9.929730] (-) TimerEvent: {}
+[9.990826] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/robot.urdf.xacro\n'}
+[10.033790] (-) TimerEvent: {}
+[10.135954] (-) TimerEvent: {}
+[10.212211] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/robot_core.xacro\n'}
+[10.236241] (-) TimerEvent: {}
+[10.338399] (-) TimerEvent: {}
+[10.440294] (-) TimerEvent: {}
+[10.446421] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/description/ros2_control.xacro\n'}
+[10.540701] (-) TimerEvent: {}
+[10.542974] (diffdrive_arduino) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[10.557202] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/ball_tracker.launch.py\n'}
+[10.568245] (rplidar_ros) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[10.640937] (-) TimerEvent: {}
+[10.700200] (diffdrive_arduino) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[10.742610] (-) TimerEvent: {}
+[10.746894] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/camera.launch.py\n'}
+[10.842856] (-) TimerEvent: {}
+[10.916175] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/joystick.launch.py\n'}
+[10.943118] (-) TimerEvent: {}
+[11.059170] (-) TimerEvent: {}
+[11.124256] (diffdrive_arduino) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[11.168961] (-) TimerEvent: {}
+[11.197005] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/launch_robot.launch.py\n'}
+[11.306226] (rplidar_ros) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[11.307296] (-) TimerEvent: {}
+[11.330765] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/launch_sim.launch.py\n'}
+[11.407627] (-) TimerEvent: {}
+[11.509256] (-) TimerEvent: {}
+[11.595591] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/localization_launch.py\n'}
+[11.609475] (-) TimerEvent: {}
+[11.713226] (-) TimerEvent: {}
+[11.815618] (-) TimerEvent: {}
+[11.919383] (-) TimerEvent: {}
+[11.964007] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/navigation_launch.py\n'}
+[12.025225] (-) TimerEvent: {}
+[12.091124] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/online_async_launch.py\n'}
+[12.139550] (-) TimerEvent: {}
+[12.244869] (-) TimerEvent: {}
+[12.302014] (rplidar_ros) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[12.348657] (-) TimerEvent: {}
+[12.369342] (diffdrive_arduino) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[12.401352] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/rplidar.launch.py\n'}
+[12.434062] (diffdrive_arduino) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[12.449136] (-) TimerEvent: {}
+[12.550288] (-) TimerEvent: {}
+[12.647166] (rplidar_ros) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[12.658070] (-) TimerEvent: {}
+[12.689307] (diffdrive_arduino) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[12.710372] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/launch/rsp.launch.py\n'}
+[12.740540] (diffdrive_arduino) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[12.762512] (-) TimerEvent: {}
+[12.860811] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/worlds/empty.world\n'}
+[12.862768] (-) TimerEvent: {}
+[12.873347] (diffdrive_arduino) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[12.963751] (-) TimerEvent: {}
+[13.076659] (-) TimerEvent: {}
+[13.192762] (diffdrive_arduino) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[13.193869] (-) TimerEvent: {}
+[13.248997] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/worlds/obstacles.world\n'}
+[13.302450] (-) TimerEvent: {}
+[13.404254] (-) TimerEvent: {}
+[13.457859] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/ament_index/resource_index/package_run_dependencies/articubot_one\n'}
+[13.520653] (-) TimerEvent: {}
+[13.640709] (-) TimerEvent: {}
+[13.715852] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/ament_index/resource_index/parent_prefix_path/articubot_one\n'}
+[13.740958] (-) TimerEvent: {}
+[13.761221] (diffdrive_arduino) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[13.860625] (-) TimerEvent: {}
+[13.924767] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.sh\n'}
+[13.960924] (-) TimerEvent: {}
+[14.006739] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/environment/ament_prefix_path.dsv\n'}
+[14.053333] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/environment/path.sh\n'}
+[14.061648] (-) TimerEvent: {}
+[14.139097] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/environment/path.dsv\n'}
+[14.161859] (-) TimerEvent: {}
+[14.193016] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/local_setup.bash\n'}
+[14.276654] (-) TimerEvent: {}
+[14.336834] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/local_setup.sh\n'}
+[14.381505] (-) TimerEvent: {}
+[14.484245] (-) TimerEvent: {}
+[14.601651] (-) TimerEvent: {}
+[14.657482] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/local_setup.zsh\n'}
+[14.702197] (-) TimerEvent: {}
+[14.803236] (-) TimerEvent: {}
+[14.832794] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/local_setup.dsv\n'}
+[14.905757] (-) TimerEvent: {}
+[15.014474] (-) TimerEvent: {}
+[15.061133] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/package.dsv\n'}
+[15.114702] (-) TimerEvent: {}
+[15.205758] (rplidar_ros) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[15.215960] (-) TimerEvent: {}
+[15.222495] (rplidar_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[15.320635] (-) TimerEvent: {}
+[15.379369] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/ament_index/resource_index/packages/articubot_one\n'}
+[15.424710] (-) TimerEvent: {}
+[15.499254] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig.cmake\n'}
+[15.528699] (-) TimerEvent: {}
+[15.636595] (-) TimerEvent: {}
+[15.728975] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/cmake/articubot_oneConfig-version.cmake\n'}
+[15.752651] (-) TimerEvent: {}
+[15.858691] (-) TimerEvent: {}
+[15.932988] (articubot_one) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/articubot_one/share/articubot_one/package.xml\n'}
+[15.976774] (-) TimerEvent: {}
+[16.081140] (-) TimerEvent: {}
+[16.183284] (-) TimerEvent: {}
+[16.238331] (articubot_one) CommandEnded: {'returncode': 0}
+[16.284061] (-) TimerEvent: {}
+[16.404590] (-) TimerEvent: {}
+[16.539288] (-) TimerEvent: {}
+[16.644656] (-) TimerEvent: {}
+[16.764902] (diffdrive_arduino) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[16.766008] (-) TimerEvent: {}
+[16.766899] (diffdrive_arduino) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[16.873617] (-) TimerEvent: {}
+[16.980669] (-) TimerEvent: {}
+[17.081674] (-) TimerEvent: {}
+[17.131735] (articubot_one) JobEnded: {'identifier': 'articubot_one', 'rc': 0}
+[17.181985] (-) TimerEvent: {}
+[17.287224] (-) TimerEvent: {}
+[17.389815] (-) TimerEvent: {}
+[17.492186] (-) TimerEvent: {}
+[17.511014] (rplidar_ros) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[17.527081] (rplidar_ros) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[17.592378] (-) TimerEvent: {}
+[17.704824] (-) TimerEvent: {}
+[17.816675] (-) TimerEvent: {}
+[17.918696] (-) TimerEvent: {}
+[18.020545] (-) TimerEvent: {}
+[18.124790] (-) TimerEvent: {}
+[18.518605] (diffdrive_arduino) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[18.520023] (-) TimerEvent: {}
+[18.555032] (diffdrive_arduino) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[18.620276] (-) TimerEvent: {}
+[18.732642] (-) TimerEvent: {}
+[18.833728] (-) TimerEvent: {}
+[18.934913] (-) TimerEvent: {}
+[19.044726] (-) TimerEvent: {}
+[19.146538] (-) TimerEvent: {}
+[19.247665] (-) TimerEvent: {}
+[19.348597] (-) TimerEvent: {}
+[19.449472] (-) TimerEvent: {}
+[19.552777] (-) TimerEvent: {}
+[19.656814] (-) TimerEvent: {}
+[19.757780] (-) TimerEvent: {}
+[19.858895] (-) TimerEvent: {}
+[19.960180] (-) TimerEvent: {}
+[20.061514] (-) TimerEvent: {}
+[20.071253] (diffdrive_arduino) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[20.161767] (-) TimerEvent: {}
+[20.264555] (-) TimerEvent: {}
+[20.348926] (rplidar_ros) StderrLine: {'line': b'\x1b[0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/rplidar_ros` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.\x1b[0m\n'}
+[20.369182] (-) TimerEvent: {}
+[20.475729] (-) TimerEvent: {}
+[20.577115] (-) TimerEvent: {}
+[20.680671] (-) TimerEvent: {}
+[20.745566] (rplidar_ros) StdoutLine: {'line': b'-- Configuring done\n'}
+[20.780868] (-) TimerEvent: {}
+[20.882052] (-) TimerEvent: {}
+[20.989145] (-) TimerEvent: {}
+[21.092655] (-) TimerEvent: {}
+[21.204679] (-) TimerEvent: {}
+[21.312742] (-) TimerEvent: {}
+[21.416734] (-) TimerEvent: {}
+[21.536682] (-) TimerEvent: {}
+[21.612928] (rplidar_ros) StdoutLine: {'line': b'-- Generating done\n'}
+[21.660669] (-) TimerEvent: {}
+[21.772684] (-) TimerEvent: {}
+[21.888677] (-) TimerEvent: {}
+[21.891948] (rplidar_ros) StdoutLine: {'line': b'-- Build files have been written to: /home/hoa_ws/Desktop/robot_ws/build/rplidar_ros\n'}
+[21.996719] (-) TimerEvent: {}
+[22.104745] (-) TimerEvent: {}
+[22.218172] (-) TimerEvent: {}
+[22.238459] (rplidar_ros) CommandEnded: {'returncode': 0}
+[22.240390] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'build'}
+[22.240847] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros', '--', '-j4', '-l4'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[22.364766] (-) TimerEvent: {}
+[22.468696] (-) TimerEvent: {}
+[22.580649] (-) TimerEvent: {}
+[22.682840] (-) TimerEvent: {}
+[22.753902] (diffdrive_arduino) StdoutLine: {'line': b'-- Configuring done\n'}
+[22.783241] (-) TimerEvent: {}
+[22.890183] (-) TimerEvent: {}
+[22.991318] (-) TimerEvent: {}
+[23.096676] (-) TimerEvent: {}
+[23.199354] (-) TimerEvent: {}
+[23.232891] (diffdrive_arduino) StdoutLine: {'line': b'-- Generating done\n'}
+[23.299605] (-) TimerEvent: {}
+[23.348543] (diffdrive_arduino) StdoutLine: {'line': b'-- Build files have been written to: /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino\n'}
+[23.399855] (-) TimerEvent: {}
+[23.429635] (diffdrive_arduino) CommandEnded: {'returncode': 0}
+[23.431519] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'build'}
+[23.431796] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino', '--', '-j4', '-l4'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[23.500266] (-) TimerEvent: {}
+[23.511812] (rplidar_ros) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/src/rplidar_node.cpp.o\x1b[0m\n'}
+[23.600454] (-) TimerEvent: {}
+[23.702005] (-) TimerEvent: {}
+[23.802994] (-) TimerEvent: {}
+[23.859278] (serial) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o\x1b[0m\n'}
+[23.906531] (-) TimerEvent: {}
+[24.007550] (-) TimerEvent: {}
+[24.109558] (-) TimerEvent: {}
+[24.211210] (-) TimerEvent: {}
+[24.231911] (diffdrive_arduino) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o\x1b[0m\n'}
+[24.311452] (-) TimerEvent: {}
+[24.412348] (-) TimerEvent: {}
+[24.514283] (-) TimerEvent: {}
+[24.616931] (-) TimerEvent: {}
+[24.717717] (-) TimerEvent: {}
+[24.819358] (-) TimerEvent: {}
+[24.921066] (-) TimerEvent: {}
+[25.023979] (-) TimerEvent: {}
+[25.128340] (-) TimerEvent: {}
+[25.229735] (-) TimerEvent: {}
+[25.332667] (-) TimerEvent: {}
+[25.436742] (-) TimerEvent: {}
+[25.540693] (-) TimerEvent: {}
+[25.641875] (-) TimerEvent: {}
+[25.743496] (-) TimerEvent: {}
+[25.844942] (-) TimerEvent: {}
+[25.956798] (-) TimerEvent: {}
+[26.058896] (-) TimerEvent: {}
+[26.168688] (-) TimerEvent: {}
+[26.272678] (-) TimerEvent: {}
+[26.376818] (-) TimerEvent: {}
+[26.478542] (-) TimerEvent: {}
+[26.579680] (-) TimerEvent: {}
+[26.680787] (-) TimerEvent: {}
+[26.784832] (-) TimerEvent: {}
+[26.889032] (-) TimerEvent: {}
+[26.993542] (-) TimerEvent: {}
+[27.100652] (-) TimerEvent: {}
+[27.204750] (-) TimerEvent: {}
+[27.316754] (-) TimerEvent: {}
+[27.440686] (-) TimerEvent: {}
+[27.543069] (-) TimerEvent: {}
+[27.665194] (-) TimerEvent: {}
+[27.788803] (-) TimerEvent: {}
+[27.892716] (-) TimerEvent: {}
+[27.995368] (-) TimerEvent: {}
+[28.100755] (-) TimerEvent: {}
+[28.201954] (-) TimerEvent: {}
+[28.303609] (-) TimerEvent: {}
+[28.404922] (-) TimerEvent: {}
+[28.508662] (-) TimerEvent: {}
+[28.609578] (-) TimerEvent: {}
+[28.633465] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:36\x1b[m\x1b[K:\n'}
+[28.635354] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:50:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"M_PI" redefined\n'}
+[28.653061] (rplidar_ros) StderrLine: {'line': b'   50 | #define M_PI 3.1415926535897932384626433832795\n'}
+[28.653751] (rplidar_ros) StderrLine: {'line': b'      | \n'}
+[28.654345] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/cmath:45\x1b[m\x1b[K,\n'}
+[28.655024] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/moving_average_statistics/types.hpp:18\x1b[m\x1b[K,\n'}
+[28.677235] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:24\x1b[m\x1b[K,\n'}
+[28.678943] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23\x1b[m\x1b[K,\n'}
+[28.680328] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50\x1b[m\x1b[K,\n'}
+[28.706093] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25\x1b[m\x1b[K,\n'}
+[28.707786] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[28.732992] (-) TimerEvent: {}
+[28.733697] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[28.735315] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[28.736852] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[28.737564] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[28.738171] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[28.738918] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[28.739615] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:34\x1b[m\x1b[K,\n'}
+[28.740229] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:36\x1b[m\x1b[K:\n'}
+[28.741142] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/math.h:1151:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[28.741717] (rplidar_ros) StderrLine: {'line': b' 1151 | # define M_PI           3.14159265358979323846  /* pi */\n'}
+[28.742303] (rplidar_ros) StderrLine: {'line': b'      | \n'}
+[28.833613] (-) TimerEvent: {}
+[28.935911] (-) TimerEvent: {}
+[29.039309] (-) TimerEvent: {}
+[29.142116] (-) TimerEvent: {}
+[29.243644] (-) TimerEvent: {}
+[29.344721] (-) TimerEvent: {}
+[29.445915] (-) TimerEvent: {}
+[29.547812] (-) TimerEvent: {}
+[29.650032] (-) TimerEvent: {}
+[29.752011] (-) TimerEvent: {}
+[29.854536] (-) TimerEvent: {}
+[29.958446] (-) TimerEvent: {}
+[30.060667] (-) TimerEvent: {}
+[30.161622] (-) TimerEvent: {}
+[30.268665] (-) TimerEvent: {}
+[30.370353] (-) TimerEvent: {}
+[30.472743] (-) TimerEvent: {}
+[30.574526] (-) TimerEvent: {}
+[30.677808] (-) TimerEvent: {}
+[30.779650] (-) TimerEvent: {}
+[30.880917] (-) TimerEvent: {}
+[30.982446] (-) TimerEvent: {}
+[31.083340] (-) TimerEvent: {}
+[31.189649] (-) TimerEvent: {}
+[31.307902] (-) TimerEvent: {}
+[31.438464] (-) TimerEvent: {}
+[31.549984] (-) TimerEvent: {}
+[31.652274] (-) TimerEvent: {}
+[31.759705] (-) TimerEvent: {}
+[31.862045] (-) TimerEvent: {}
+[31.964144] (-) TimerEvent: {}
+[32.070309] (-) TimerEvent: {}
+[32.173975] (-) TimerEvent: {}
+[32.276256] (-) TimerEvent: {}
+[32.378730] (-) TimerEvent: {}
+[32.408561] (serial) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX static library libserial.a\x1b[0m\n'}
+[32.479045] (-) TimerEvent: {}
+[32.580652] (-) TimerEvent: {}
+[32.685129] (-) TimerEvent: {}
+[32.688033] (serial) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[32.788157] (-) TimerEvent: {}
+[32.907334] (-) TimerEvent: {}
+[32.982358] (serial) StdoutLine: {'line': b'[ 50%] Built target serial\n'}
+[33.008824] (-) TimerEvent: {}
+[33.122142] (-) TimerEvent: {}
+[33.223913] (-) TimerEvent: {}
+[33.257327] (serial) StdoutLine: {'line': b'[ 50%] Built target gtest_main\n'}
+[33.336795] (-) TimerEvent: {}
+[33.438356] (-) TimerEvent: {}
+[33.540193] (-) TimerEvent: {}
+[33.642189] (-) TimerEvent: {}
+[33.743824] (-) TimerEvent: {}
+[33.846378] (-) TimerEvent: {}
+[33.948314] (-) TimerEvent: {}
+[34.050750] (-) TimerEvent: {}
+[34.152835] (-) TimerEvent: {}
+[34.254080] (-) TimerEvent: {}
+[34.355462] (-) TimerEvent: {}
+[34.457285] (-) TimerEvent: {}
+[34.560798] (-) TimerEvent: {}
+[34.680681] (-) TimerEvent: {}
+[34.788725] (-) TimerEvent: {}
+[34.890663] (-) TimerEvent: {}
+[34.992432] (-) TimerEvent: {}
+[35.094164] (-) TimerEvent: {}
+[35.195612] (-) TimerEvent: {}
+[35.297138] (-) TimerEvent: {}
+[35.400659] (-) TimerEvent: {}
+[35.504793] (-) TimerEvent: {}
+[35.612795] (-) TimerEvent: {}
+[35.716750] (-) TimerEvent: {}
+[35.820662] (-) TimerEvent: {}
+[35.924741] (-) TimerEvent: {}
+[36.028662] (-) TimerEvent: {}
+[36.132712] (-) TimerEvent: {}
+[36.236704] (-) TimerEvent: {}
+[36.340649] (-) TimerEvent: {}
+[36.441597] (-) TimerEvent: {}
+[36.542848] (-) TimerEvent: {}
+[36.644846] (-) TimerEvent: {}
+[36.746633] (-) TimerEvent: {}
+[36.848729] (-) TimerEvent: {}
+[36.952729] (-) TimerEvent: {}
+[37.054487] (-) TimerEvent: {}
+[37.155673] (-) TimerEvent: {}
+[37.258037] (-) TimerEvent: {}
+[37.361704] (-) TimerEvent: {}
+[37.463250] (-) TimerEvent: {}
+[37.568681] (-) TimerEvent: {}
+[37.670748] (-) TimerEvent: {}
+[37.772816] (-) TimerEvent: {}
+[37.875110] (-) TimerEvent: {}
+[37.978955] (-) TimerEvent: {}
+[38.082226] (-) TimerEvent: {}
+[38.184169] (-) TimerEvent: {}
+[38.286646] (-) TimerEvent: {}
+[38.396810] (-) TimerEvent: {}
+[38.500842] (-) TimerEvent: {}
+[38.602912] (-) TimerEvent: {}
+[38.704824] (-) TimerEvent: {}
+[38.807766] (-) TimerEvent: {}
+[38.914962] (-) TimerEvent: {}
+[39.016795] (-) TimerEvent: {}
+[39.120935] (-) TimerEvent: {}
+[39.224781] (-) TimerEvent: {}
+[39.328704] (-) TimerEvent: {}
+[39.429833] (-) TimerEvent: {}
+[39.531680] (-) TimerEvent: {}
+[39.633508] (-) TimerEvent: {}
+[39.735585] (-) TimerEvent: {}
+[39.840814] (-) TimerEvent: {}
+[39.944819] (-) TimerEvent: {}
+[40.048876] (-) TimerEvent: {}
+[40.150951] (-) TimerEvent: {}
+[40.256810] (-) TimerEvent: {}
+[40.358918] (-) TimerEvent: {}
+[40.459927] (-) TimerEvent: {}
+[40.561397] (-) TimerEvent: {}
+[40.663048] (-) TimerEvent: {}
+[40.765140] (-) TimerEvent: {}
+[40.866583] (-) TimerEvent: {}
+[40.968165] (-) TimerEvent: {}
+[41.070543] (-) TimerEvent: {}
+[41.171982] (-) TimerEvent: {}
+[41.277411] (-) TimerEvent: {}
+[41.380433] (-) TimerEvent: {}
+[41.483976] (-) TimerEvent: {}
+[41.586899] (-) TimerEvent: {}
+[41.692856] (-) TimerEvent: {}
+[41.796867] (-) TimerEvent: {}
+[41.900747] (-) TimerEvent: {}
+[42.008717] (-) TimerEvent: {}
+[42.112746] (-) TimerEvent: {}
+[42.216682] (-) TimerEvent: {}
+[42.320211] (-) TimerEvent: {}
+[42.421894] (-) TimerEvent: {}
+[42.522922] (-) TimerEvent: {}
+[42.625022] (-) TimerEvent: {}
+[42.727142] (-) TimerEvent: {}
+[42.830090] (-) TimerEvent: {}
+[42.933027] (-) TimerEvent: {}
+[43.035022] (-) TimerEvent: {}
+[43.137103] (-) TimerEvent: {}
+[43.239183] (-) TimerEvent: {}
+[43.341292] (-) TimerEvent: {}
+[43.443284] (-) TimerEvent: {}
+[43.545341] (-) TimerEvent: {}
+[43.649669] (-) TimerEvent: {}
+[43.754151] (-) TimerEvent: {}
+[43.857292] (-) TimerEvent: {}
+[43.958451] (-) TimerEvent: {}
+[44.059570] (-) TimerEvent: {}
+[44.160683] (-) TimerEvent: {}
+[44.262489] (-) TimerEvent: {}
+[44.368977] (-) TimerEvent: {}
+[44.471849] (-) TimerEvent: {}
+[44.573374] (-) TimerEvent: {}
+[44.674344] (-) TimerEvent: {}
+[44.776441] (-) TimerEvent: {}
+[44.878674] (-) TimerEvent: {}
+[44.980803] (-) TimerEvent: {}
+[45.082683] (-) TimerEvent: {}
+[45.184519] (-) TimerEvent: {}
+[45.220197] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[45.224903] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:41\x1b[m\x1b[K,\n'}
+[45.226098] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:36\x1b[m\x1b[K:\n'}
+[45.227133] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_protocol.h:59:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.228347] (rplidar_ros) StderrLine: {'line': b'   59 |     _u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[45.229575] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[45.230613] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[45.231686] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:41\x1b[m\x1b[K,\n'}
+[45.233038] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:36\x1b[m\x1b[K:\n'}
+[45.234177] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_cmd.h:260:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.235325] (rplidar_ros) StderrLine: {'line': b'  260 |     _u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[45.236311] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[45.284722] (-) TimerEvent: {}
+[45.386716] (-) TimerEvent: {}
+[45.488811] (-) TimerEvent: {}
+[45.590930] (-) TimerEvent: {}
+[45.626199] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rplidar_ros::rplidar_node::stop_motor({anonymous}::EmptyRequest, {anonymous}::EmptyResponse)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[45.627761] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:248:50:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.629346] (rplidar_ros) StderrLine: {'line': b'  248 | void rplidar_node::stop_motor(\x1b[01;35m\x1b[Kconst EmptyRequest req\x1b[m\x1b[K, EmptyResponse res)\n'}
+[45.630655] (rplidar_ros) StderrLine: {'line': b'      |                               \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[45.632204] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:248:69:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kres\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.633629] (rplidar_ros) StderrLine: {'line': b'  248 | void rplidar_node::stop_motor(const EmptyRequest req, \x1b[01;35m\x1b[KEmptyResponse res\x1b[m\x1b[K)\n'}
+[45.634978] (rplidar_ros) StderrLine: {'line': b'      |                                                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[45.639377] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rplidar_ros::rplidar_node::start_motor({anonymous}::EmptyRequest, {anonymous}::EmptyResponse)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[45.640783] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:259:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.642133] (rplidar_ros) StderrLine: {'line': b'  259 | void rplidar_node::start_motor(\x1b[01;35m\x1b[Kconst EmptyRequest req\x1b[m\x1b[K, EmptyResponse res)\n'}
+[45.643404] (rplidar_ros) StderrLine: {'line': b'      |                                \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[45.644918] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:259:70:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kres\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.646298] (rplidar_ros) StderrLine: {'line': b'  259 | void rplidar_node::start_motor(const EmptyRequest req, \x1b[01;35m\x1b[KEmptyResponse res\x1b[m\x1b[K)\n'}
+[45.656690] (rplidar_ros) StderrLine: {'line': b'      |                                                        \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[45.680822] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rplidar_ros::rplidar_node::publish_loop()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[45.682047] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:362:25:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.682883] (rplidar_ros) StderrLine: {'line': b'  362 |           for (j = 0; \x1b[01;35m\x1b[Kj < m_angle_compensate_multiple\x1b[m\x1b[K; j++) {\n'}
+[45.683589] (rplidar_ros) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[45.685131] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:383:44:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.686156] (rplidar_ros) StderrLine: {'line': b'  383 |       for (size_t x = start_node, y = 0; \x1b[01;35m\x1b[Kx < end_node\x1b[m\x1b[K; ++x, ++y) {\n'}
+[45.686868] (rplidar_ros) StderrLine: {'line': b'      |                                          \x1b[01;35m\x1b[K~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[45.688143] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:390:11:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kangle_min\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.688986] (rplidar_ros) StderrLine: {'line': b'  390 |     float \x1b[01;35m\x1b[Kangle_min\x1b[m\x1b[K = deg_2_rad(0.0f);\n'}
+[45.689733] (rplidar_ros) StderrLine: {'line': b'      |           \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[45.690400] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/rplidar_node.cpp:391:11:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kangle_max\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[45.691509] (-) TimerEvent: {}
+[45.703573] (rplidar_ros) StderrLine: {'line': b'  391 |     float \x1b[01;35m\x1b[Kangle_max\x1b[m\x1b[K = deg_2_rad(359.0f);\n'}
+[45.704696] (rplidar_ros) StderrLine: {'line': b'      |           \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[45.791758] (-) TimerEvent: {}
+[45.892905] (-) TimerEvent: {}
+[45.994002] (-) TimerEvent: {}
+[46.096745] (-) TimerEvent: {}
+[46.198723] (-) TimerEvent: {}
+[46.300782] (-) TimerEvent: {}
+[46.404791] (-) TimerEvent: {}
+[46.506717] (-) TimerEvent: {}
+[46.607741] (-) TimerEvent: {}
+[46.708665] (-) TimerEvent: {}
+[46.810416] (-) TimerEvent: {}
+[46.912260] (-) TimerEvent: {}
+[47.015045] (-) TimerEvent: {}
+[47.115976] (-) TimerEvent: {}
+[47.217105] (-) TimerEvent: {}
+[47.318322] (-) TimerEvent: {}
+[47.419551] (-) TimerEvent: {}
+[47.520662] (-) TimerEvent: {}
+[47.622644] (-) TimerEvent: {}
+[47.724594] (-) TimerEvent: {}
+[47.836544] (-) TimerEvent: {}
+[47.938659] (-) TimerEvent: {}
+[48.040601] (-) TimerEvent: {}
+[48.142533] (-) TimerEvent: {}
+[48.244244] (-) TimerEvent: {}
+[48.346090] (-) TimerEvent: {}
+[48.474686] (-) TimerEvent: {}
+[48.575726] (-) TimerEvent: {}
+[48.679082] (-) TimerEvent: {}
+[48.712916] (serial) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[48.779302] (-) TimerEvent: {}
+[48.880274] (-) TimerEvent: {}
+[48.985772] (-) TimerEvent: {}
+[49.087138] (-) TimerEvent: {}
+[49.188031] (-) TimerEvent: {}
+[49.289052] (-) TimerEvent: {}
+[49.390038] (-) TimerEvent: {}
+[49.450727] (serial) StdoutLine: {'line': b'[ 57%] Built target gtest\n'}
+[49.490219] (-) TimerEvent: {}
+[49.592135] (-) TimerEvent: {}
+[49.662000] (serial) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o\x1b[0m\n'}
+[49.692353] (-) TimerEvent: {}
+[49.794246] (-) TimerEvent: {}
+[49.895391] (-) TimerEvent: {}
+[49.996449] (-) TimerEvent: {}
+[50.097459] (-) TimerEvent: {}
+[50.198471] (-) TimerEvent: {}
+[50.300414] (-) TimerEvent: {}
+[50.402513] (-) TimerEvent: {}
+[50.504923] (-) TimerEvent: {}
+[50.606866] (-) TimerEvent: {}
+[50.708881] (-) TimerEvent: {}
+[50.811098] (-) TimerEvent: {}
+[50.914096] (-) TimerEvent: {}
+[51.016124] (-) TimerEvent: {}
+[51.118439] (-) TimerEvent: {}
+[51.221325] (-) TimerEvent: {}
+[51.323720] (-) TimerEvent: {}
+[51.425822] (-) TimerEvent: {}
+[51.528022] (-) TimerEvent: {}
+[51.630351] (-) TimerEvent: {}
+[51.734728] (-) TimerEvent: {}
+[51.837645] (-) TimerEvent: {}
+[51.938773] (-) TimerEvent: {}
+[51.944599] (serial) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable serial_example\x1b[0m\n'}
+[52.038971] (-) TimerEvent: {}
+[52.140183] (-) TimerEvent: {}
+[52.242029] (-) TimerEvent: {}
+[52.347180] (-) TimerEvent: {}
+[52.457858] (-) TimerEvent: {}
+[52.479513] (serial) StdoutLine: {'line': b'[ 71%] Built target serial_example\n'}
+[52.558216] (-) TimerEvent: {}
+[52.569352] (diffdrive_arduino) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libdiffdrive_arduino.so\x1b[0m\n'}
+[52.643881] (serial) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o\x1b[0m\n'}
+[52.658480] (-) TimerEvent: {}
+[52.761091] (-) TimerEvent: {}
+[52.866547] (-) TimerEvent: {}
+[52.968129] (-) TimerEvent: {}
+[53.068992] (-) TimerEvent: {}
+[53.169907] (-) TimerEvent: {}
+[53.270805] (-) TimerEvent: {}
+[53.372208] (-) TimerEvent: {}
+[53.473157] (-) TimerEvent: {}
+[53.574246] (-) TimerEvent: {}
+[53.676320] (-) TimerEvent: {}
+[53.778114] (-) TimerEvent: {}
+[53.880237] (-) TimerEvent: {}
+[53.982735] (-) TimerEvent: {}
+[54.085035] (-) TimerEvent: {}
+[54.191991] (-) TimerEvent: {}
+[54.197074] (diffdrive_arduino) StdoutLine: {'line': b'[100%] Built target diffdrive_arduino\n'}
+[54.257937] (diffdrive_arduino) CommandEnded: {'returncode': 0}
+[54.271026] (diffdrive_arduino) JobProgress: {'identifier': 'diffdrive_arduino', 'progress': 'install'}
+[54.271406] (diffdrive_arduino) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[54.296742] (-) TimerEvent: {}
+[54.315876] (diffdrive_arduino) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[54.322843] (diffdrive_arduino) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[54.329483] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino//diffdrive_arduino.xml\n'}
+[54.396988] (-) TimerEvent: {}
+[54.406133] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/arduino_comms.hpp\n'}
+[54.479281] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/diffbot_system.hpp\n'}
+[54.497227] (-) TimerEvent: {}
+[54.532706] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/visibility_control.h\n'}
+[54.578597] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/wheel.hpp\n'}
+[54.597456] (-) TimerEvent: {}
+[54.699540] (-) TimerEvent: {}
+[54.753227] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/view_robot.launch.py\n'}
+[54.799760] (-) TimerEvent: {}
+[54.819876] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/ros2_control/diffbot.ros2_control.xacro\n'}
+[54.887231] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.materials.xacro\n'}
+[54.904672] (-) TimerEvent: {}
+[54.948167] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.urdf.xacro\n'}
+[55.004902] (-) TimerEvent: {}
+[55.015269] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot_description.urdf.xacro\n'}
+[55.100929] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot.rviz\n'}
+[55.105280] (-) TimerEvent: {}
+[55.141062] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot_view.rviz\n'}
+[55.204292] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/diffbot.launch.py\n'}
+[55.206384] (-) TimerEvent: {}
+[55.250620] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/config/diffbot_controllers.yaml\n'}
+[55.300098] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.sh\n'}
+[55.307181] (-) TimerEvent: {}
+[55.365323] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.dsv\n'}
+[55.407972] (-) TimerEvent: {}
+[55.434438] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/package_run_dependencies/diffdrive_arduino\n'}
+[55.507742] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/parent_prefix_path/diffdrive_arduino\n'}
+[55.508689] (-) TimerEvent: {}
+[55.564933] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.sh\n'}
+[55.608928] (-) TimerEvent: {}
+[55.636711] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.dsv\n'}
+[55.692602] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.sh\n'}
+[55.709519] (-) TimerEvent: {}
+[55.753328] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.dsv\n'}
+[55.800107] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.bash\n'}
+[55.809756] (-) TimerEvent: {}
+[55.849713] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.sh\n'}
+[55.901288] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.zsh\n'}
+[55.910114] (-) TimerEvent: {}
+[55.950776] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.dsv\n'}
+[56.010477] (-) TimerEvent: {}
+[56.019078] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv\n'}
+[56.068780] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/packages/diffdrive_arduino\n'}
+[56.110773] (-) TimerEvent: {}
+[56.119469] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/diffdrive_arduino\n'}
+[56.192796] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[56.211226] (-) TimerEvent: {}
+[56.290768] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[56.316921] (-) TimerEvent: {}
+[56.375662] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig.cmake\n'}
+[56.419539] (-) TimerEvent: {}
+[56.439730] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig-version.cmake\n'}
+[56.491002] (diffdrive_arduino) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.xml\n'}
+[56.519833] (-) TimerEvent: {}
+[56.590746] (diffdrive_arduino) StdoutLine: {'line': b'-- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so\n'}
+[56.591762] (diffdrive_arduino) StdoutLine: {'line': b'-- Set runtime path of "/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so" to ""\n'}
+[56.592717] (diffdrive_arduino) StdoutLine: {'line': b'-- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport.cmake\n'}
+[56.599948] (diffdrive_arduino) StdoutLine: {'line': b'-- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport-noconfig.cmake\n'}
+[56.616528] (diffdrive_arduino) CommandEnded: {'returncode': 0}
+[56.622215] (-) TimerEvent: {}
+[56.725710] (-) TimerEvent: {}
+[56.839740] (-) TimerEvent: {}
+[56.950378] (-) TimerEvent: {}
+[57.012278] (diffdrive_arduino) JobEnded: {'identifier': 'diffdrive_arduino', 'rc': 0}
+[57.050644] (-) TimerEvent: {}
+[57.155014] (-) TimerEvent: {}
+[57.260142] (-) TimerEvent: {}
+[57.362191] (-) TimerEvent: {}
+[57.464050] (-) TimerEvent: {}
+[57.566018] (-) TimerEvent: {}
+[57.668765] (-) TimerEvent: {}
+[57.772645] (-) TimerEvent: {}
+[57.873972] (-) TimerEvent: {}
+[57.977007] (-) TimerEvent: {}
+[58.080781] (-) TimerEvent: {}
+[58.184060] (-) TimerEvent: {}
+[58.287513] (-) TimerEvent: {}
+[58.390089] (-) TimerEvent: {}
+[58.492907] (-) TimerEvent: {}
+[58.595667] (-) TimerEvent: {}
+[58.698521] (-) TimerEvent: {}
+[58.801937] (-) TimerEvent: {}
+[58.907343] (-) TimerEvent: {}
+[59.010700] (-) TimerEvent: {}
+[59.113632] (-) TimerEvent: {}
+[59.217338] (-) TimerEvent: {}
+[59.320700] (-) TimerEvent: {}
+[59.421910] (-) TimerEvent: {}
+[59.524669] (-) TimerEvent: {}
+[59.625727] (-) TimerEvent: {}
+[59.727923] (-) TimerEvent: {}
+[59.829554] (-) TimerEvent: {}
+[59.930873] (-) TimerEvent: {}
+[60.032010] (-) TimerEvent: {}
+[60.133558] (-) TimerEvent: {}
+[60.234723] (-) TimerEvent: {}
+[60.335660] (-) TimerEvent: {}
+[60.436654] (-) TimerEvent: {}
+[60.537632] (-) TimerEvent: {}
+[60.638671] (-) TimerEvent: {}
+[60.739646] (-) TimerEvent: {}
+[60.787384] (serial) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable serial-test-timer\x1b[0m\n'}
+[60.839854] (-) TimerEvent: {}
+[60.942745] (-) TimerEvent: {}
+[61.043749] (-) TimerEvent: {}
+[61.145098] (-) TimerEvent: {}
+[61.249288] (-) TimerEvent: {}
+[61.350369] (-) TimerEvent: {}
+[61.414652] (serial) StdoutLine: {'line': b'[ 85%] Built target serial-test-timer\n'}
+[61.450632] (-) TimerEvent: {}
+[61.551728] (-) TimerEvent: {}
+[61.556305] (serial) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o\x1b[0m\n'}
+[61.651955] (-) TimerEvent: {}
+[61.753361] (-) TimerEvent: {}
+[61.854265] (-) TimerEvent: {}
+[61.955115] (-) TimerEvent: {}
+[62.055991] (-) TimerEvent: {}
+[62.156895] (-) TimerEvent: {}
+[62.257677] (-) TimerEvent: {}
+[62.358619] (-) TimerEvent: {}
+[62.459561] (-) TimerEvent: {}
+[62.560662] (-) TimerEvent: {}
+[62.661648] (-) TimerEvent: {}
+[62.762518] (-) TimerEvent: {}
+[62.863421] (-) TimerEvent: {}
+[62.964448] (-) TimerEvent: {}
+[63.065457] (-) TimerEvent: {}
+[63.166310] (-) TimerEvent: {}
+[63.267214] (-) TimerEvent: {}
+[63.368099] (-) TimerEvent: {}
+[63.468965] (-) TimerEvent: {}
+[63.569935] (-) TimerEvent: {}
+[63.671362] (-) TimerEvent: {}
+[63.772490] (-) TimerEvent: {}
+[63.873709] (-) TimerEvent: {}
+[63.916704] (rplidar_ros) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/sdk/src/arch/linux/timer.cpp.o\x1b[0m\n'}
+[63.973922] (-) TimerEvent: {}
+[64.084533] (-) TimerEvent: {}
+[64.185453] (-) TimerEvent: {}
+[64.286295] (-) TimerEvent: {}
+[64.387188] (-) TimerEvent: {}
+[64.488295] (-) TimerEvent: {}
+[64.589708] (-) TimerEvent: {}
+[64.691169] (-) TimerEvent: {}
+[64.792596] (-) TimerEvent: {}
+[64.893869] (-) TimerEvent: {}
+[64.995267] (-) TimerEvent: {}
+[65.096894] (-) TimerEvent: {}
+[65.198300] (-) TimerEvent: {}
+[65.300019] (-) TimerEvent: {}
+[65.401486] (-) TimerEvent: {}
+[65.502694] (-) TimerEvent: {}
+[65.603849] (-) TimerEvent: {}
+[65.704838] (-) TimerEvent: {}
+[65.805751] (-) TimerEvent: {}
+[65.906746] (-) TimerEvent: {}
+[66.008100] (-) TimerEvent: {}
+[66.110433] (-) TimerEvent: {}
+[66.212095] (-) TimerEvent: {}
+[66.313515] (-) TimerEvent: {}
+[66.414663] (-) TimerEvent: {}
+[66.515837] (-) TimerEvent: {}
+[66.562723] (serial) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/bind.hpp:30\x1b[m\x1b[K,\n'}
+[66.563589] (serial) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/serial/tests/unix_serial_tests.cc:23\x1b[m\x1b[K:\n'}
+[66.564107] (serial) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/boost/bind.hpp:36:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.\x1b[m\x1b[K\xe2\x80\x99\n'}
+[66.564799] (serial) StderrLine: {'line': b'   36 | \x1b[01;36m\x1b[KBOOST_PRAGMA_MESSAGE\x1b[m\x1b[K(\n'}
+[66.565391] (serial) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[66.616014] (-) TimerEvent: {}
+[66.718058] (-) TimerEvent: {}
+[66.754148] (rplidar_ros) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/sdk/src/hal/thread.cpp.o\x1b[0m\n'}
+[66.818263] (-) TimerEvent: {}
+[66.919119] (-) TimerEvent: {}
+[67.019953] (-) TimerEvent: {}
+[67.120776] (-) TimerEvent: {}
+[67.221607] (-) TimerEvent: {}
+[67.322485] (-) TimerEvent: {}
+[67.423696] (-) TimerEvent: {}
+[67.466627] (serial) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable serial-test\x1b[0m\n'}
+[67.523871] (-) TimerEvent: {}
+[67.625665] (-) TimerEvent: {}
+[67.726636] (-) TimerEvent: {}
+[67.827662] (-) TimerEvent: {}
+[67.929824] (-) TimerEvent: {}
+[68.031811] (-) TimerEvent: {}
+[68.057393] (serial) StdoutLine: {'line': b'[100%] Built target serial-test\n'}
+[68.107562] (serial) CommandEnded: {'returncode': 0}
+[68.111215] (serial) JobProgress: {'identifier': 'serial', 'progress': 'install'}
+[68.112134] (serial) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hoa_ws/Desktop/robot_ws/build/serial'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[68.132047] (-) TimerEvent: {}
+[68.149119] (serial) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[68.152759] (serial) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[68.155852] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/lib/libserial.a\n'}
+[68.199510] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/include/serial/serial.h\n'}
+[68.232248] (-) TimerEvent: {}
+[68.242528] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/include/serial/v8stdint.h\n'}
+[68.290585] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/library_path.sh\n'}
+[68.332712] (-) TimerEvent: {}
+[68.333852] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/library_path.dsv\n'}
+[68.379517] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial\n'}
+[68.425188] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial\n'}
+[68.433162] (-) TimerEvent: {}
+[68.467572] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/ament_prefix_path.sh\n'}
+[68.504080] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/ament_prefix_path.dsv\n'}
+[68.533382] (-) TimerEvent: {}
+[68.542775] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/path.sh\n'}
+[68.578204] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/environment/path.dsv\n'}
+[68.614552] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.bash\n'}
+[68.633630] (-) TimerEvent: {}
+[68.653405] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.sh\n'}
+[68.688095] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.zsh\n'}
+[68.724921] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/local_setup.dsv\n'}
+[68.733840] (-) TimerEvent: {}
+[68.774102] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/package.dsv\n'}
+[68.809727] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/ament_index/resource_index/packages/serial\n'}
+[68.834110] (-) TimerEvent: {}
+[68.848395] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[68.889909] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[68.924970] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/serialConfig.cmake\n'}
+[68.934293] (-) TimerEvent: {}
+[68.936270] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[68.937287] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[68.937818] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[68.938316] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_protocol.h:59:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[68.938801] (rplidar_ros) StderrLine: {'line': b'   59 |     _u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[68.939267] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[68.939746] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[68.940214] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[68.940830] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/hal/thread.cpp:35\x1b[m\x1b[K:\n'}
+[68.941329] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_cmd.h:260:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[68.941823] (rplidar_ros) StderrLine: {'line': b'  260 |     _u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[68.942301] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[68.944252] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/hal/thread.cpp:43\x1b[m\x1b[K:\n'}
+[68.945084] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic rp::hal::Thread rp::hal::Thread::create(thread_proc_t, void*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[68.945849] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/arch/linux/thread.hpp:48:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcast between incompatible function types from \xe2\x80\x98\x1b[01m\x1b[Kthread_proc_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int (*)(void*)\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kvoid* (*)(void*)\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type\x07-Wcast-function-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[68.946392] (rplidar_ros) StderrLine: {'line': b'   48 |     pthread_create((pthread_t *)&newborn._handle, NULL, \x1b[01;35m\x1b[K(void * (*)(void *))proc\x1b[m\x1b[K, data);\n'}
+[68.946916] (rplidar_ros) StderrLine: {'line': b'      |                                                         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[68.948018] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/arch/linux/thread.hpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::hal::Thread::join(long unsigned int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[68.948874] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/arch/linux/thread.hpp:129:37:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[68.949514] (rplidar_ros) StderrLine: {'line': b'  129 | u_result Thread::join(\x1b[01;35m\x1b[Kunsigned long timeout\x1b[m\x1b[K)\n'}
+[68.950179] (rplidar_ros) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[68.963358] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/cmake/serialConfig-version.cmake\n'}
+[69.004589] (serial) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/serial/share/serial/package.xml\n'}
+[69.034529] (-) TimerEvent: {}
+[69.073072] (serial) CommandEnded: {'returncode': 0}
+[69.134767] (-) TimerEvent: {}
+[69.156033] (serial) JobEnded: {'identifier': 'serial', 'rc': 0}
+[69.234979] (-) TimerEvent: {}
+[69.335847] (-) TimerEvent: {}
+[69.358717] (rplidar_ros) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/sdk/src/rplidar_driver.cpp.o\x1b[0m\n'}
+[69.436042] (-) TimerEvent: {}
+[69.536788] (-) TimerEvent: {}
+[69.637477] (-) TimerEvent: {}
+[69.738158] (-) TimerEvent: {}
+[69.838883] (-) TimerEvent: {}
+[69.939581] (-) TimerEvent: {}
+[70.040268] (-) TimerEvent: {}
+[70.141040] (-) TimerEvent: {}
+[70.241708] (-) TimerEvent: {}
+[70.342431] (-) TimerEvent: {}
+[70.443176] (-) TimerEvent: {}
+[70.543977] (-) TimerEvent: {}
+[70.644797] (-) TimerEvent: {}
+[70.745635] (-) TimerEvent: {}
+[70.846415] (-) TimerEvent: {}
+[70.947162] (-) TimerEvent: {}
+[71.047976] (-) TimerEvent: {}
+[71.148780] (-) TimerEvent: {}
+[71.249607] (-) TimerEvent: {}
+[71.275458] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[71.276105] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[71.276572] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:35\x1b[m\x1b[K:\n'}
+[71.277258] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_protocol.h:59:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.277732] (rplidar_ros) StderrLine: {'line': b'   59 |     _u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[71.278118] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[71.278466] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[71.278796] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[71.279131] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:35\x1b[m\x1b[K:\n'}
+[71.279539] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_cmd.h:260:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.280003] (rplidar_ros) StderrLine: {'line': b'  260 |     _u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[71.280363] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[71.349776] (-) TimerEvent: {}
+[71.450549] (-) TimerEvent: {}
+[71.551447] (-) TimerEvent: {}
+[71.652244] (-) TimerEvent: {}
+[71.748013] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::reset(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.761015] (-) TimerEvent: {}
+[71.761443] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:121:46:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.762152] (rplidar_ros) StderrLine: {'line': b'  121 | u_result RPlidarDriverImplCommon::reset(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[71.762699] (rplidar_ros) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[71.763095] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::checkIfTofLidar(bool&, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.763498] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:275:75:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.763866] (rplidar_ros) StderrLine: {'line': b'  275 | u_result RPlidarDriverImplCommon::checkIfTofLidar(bool & isTofLidar, \x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[71.764358] (rplidar_ros) StderrLine: {'line': b'      |                                                                      \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[71.766126] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::standalone::rplidar::RPlidarDriverImplCommon::_getSyncBitByAngle(int, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.766733] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:671:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Klast_angleInc_q16\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable\x07-Wunused-but-set-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.767148] (rplidar_ros) StderrLine: {'line': b'  671 |     static int \x1b[01;35m\x1b[Klast_angleInc_q16\x1b[m\x1b[K = 0;\n'}
+[71.767516] (rplidar_ros) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.767872] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:673:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.768252] (rplidar_ros) StderrLine: {'line': b'  673 |     int \x1b[01;35m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K = (int)((5 << 16) / angleInc_q16) + 1;//find syncBit in 0~3 degree\n'}
+[71.768844] (rplidar_ros) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.771179] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::_cacheUltraCapsuledScanData()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.771796] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:771:46:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Klast_scan_count\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.772310] (rplidar_ros) StderrLine: {'line': b'  771 |     size_t                                   \x1b[01;35m\x1b[Klast_scan_count\x1b[m\x1b[K = 0;\n'}
+[71.772775] (rplidar_ros) StderrLine: {'line': b'      |                                              \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.774308] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::standalone::rplidar::RPlidarDriverImplCommon::_capsuleToNormal(const rplidar_response_capsule_measurement_nodes_t&, rplidar_response_measurement_node_hq_t*, size_t&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.774910] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:850:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.775394] (rplidar_ros) StderrLine: {'line': b'  850 |             int \x1b[01;35m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K = (int)((2 << 16) / angleInc_q16) + 1;//find syncBit in 0~1 degree\n'}
+[71.775881] (rplidar_ros) StderrLine: {'line': b'      |                 \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.776590] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::standalone::rplidar::RPlidarDriverImplCommon::_dense_capsuleToNormal(const rplidar_response_capsule_measurement_nodes_t&, rplidar_response_measurement_node_hq_t*, size_t&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.777190] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:903:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktype qualifiers ignored on cast result type [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers\x07-Wignored-qualifiers\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.777640] (rplidar_ros) StderrLine: {'line': b'  903 |             const int dist = \x1b[01;35m\x1b[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)\x1b[m\x1b[K;\n'}
+[71.778091] (rplidar_ros) StderrLine: {'line': b'      |                              \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.781298] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[K_u32 rp::standalone::rplidar::_crc32cal(_u32, void*, _u16)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.781872] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1027:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ksuggest parentheses around \xe2\x80\x98\x1b[01m\x1b[K-\x1b[m\x1b[K\xe2\x80\x99 in operand of \xe2\x80\x98\x1b[01m\x1b[K&\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses\x07-Wparentheses\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.782489] (rplidar_ros) StderrLine: {'line': b' 1027 |     _u8 leftBytes = \x1b[01;35m\x1b[K4 - len\x1b[m\x1b[K & 0x3;\n'}
+[71.782874] (rplidar_ros) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~\x1b[m\x1b[K\n'}
+[71.787260] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::standalone::rplidar::RPlidarDriverImplCommon::_ultraCapsuleToNormal(const rplidar_response_ultra_capsule_measurement_nodes_t&, rplidar_response_measurement_node_hq_t*, size_t&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.787969] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1238:32:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.788373] (rplidar_ros) StderrLine: {'line': b' 1238 |             if ((\x1b[01;35m\x1b[Kdist_predict1 == 0xFFFFFE00\x1b[m\x1b[K) || (dist_predict1 == 0x1FF)) {\n'}
+[71.788939] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.789593] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1246:32:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.790016] (rplidar_ros) StderrLine: {'line': b' 1246 |             if ((\x1b[01;35m\x1b[Kdist_predict2 == 0xFFFFFE00\x1b[m\x1b[K) || (dist_predict2 == 0x1FF)) {\n'}
+[71.790509] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.790921] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1256:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.791390] (rplidar_ros) StderrLine: {'line': b' 1256 |                 int \x1b[01;35m\x1b[KsyncBit_check_threshold\x1b[m\x1b[K = (int)((3 << 16) / angleInc_q16)+1;//find syncBit in 0~1 degree\n'}
+[71.791789] (rplidar_ros) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.808610] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::getAllSupportedScanModes(std::vector<rp::standalone::rplidar::RplidarScanMode>&, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.809432] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1484:105:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KtimeoutInMs\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.810127] (rplidar_ros) StderrLine: {'line': b' 1484 | u_result RPlidarDriverImplCommon::getAllSupportedScanModes(std::vector<RplidarScanMode>& outModes, \x1b[01;35m\x1b[K_u32 timeoutInMs\x1b[m\x1b[K)\n'}
+[71.810579] (rplidar_ros) StderrLine: {'line': b'      |                                                                                                    \x1b[01;35m\x1b[K~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[71.812241] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::startScan(bool, bool, _u32, rp::standalone::rplidar::RplidarScanMode*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.813028] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1581:83:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Koptions\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.813673] (rplidar_ros) StderrLine: {'line': b' 1581 | u_result RPlidarDriverImplCommon::startScan(bool force, bool useTypicalScan, \x1b[01;35m\x1b[K_u32 options\x1b[m\x1b[K, RplidarScanMode* outUsedScanMode)\n'}
+[71.814070] (rplidar_ros) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[71.818109] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::stop(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.818711] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1805:45:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.819196] (rplidar_ros) StderrLine: {'line': b' 1805 | u_result RPlidarDriverImplCommon::stop(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[71.819569] (rplidar_ros) StderrLine: {'line': b'      |                                        \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[71.830763] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::setLidarSpinSpeed(_u16, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.831372] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2193:68:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.831804] (rplidar_ros) StderrLine: {'line': b' 2193 | u_result RPlidarDriverImplCommon::setLidarSpinSpeed(_u16 rpm, \x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K)\n'}
+[71.832248] (rplidar_ros) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[71.834852] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverSerial::connect(const char*, _u32, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.835579] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2270:83:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.836029] (rplidar_ros) StderrLine: {'line': b' 2270 | u_result RPlidarDriverSerial::connect(const char * port_path, _u32 baudrate, \x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K)\n'}
+[71.836426] (rplidar_ros) StderrLine: {'line': b'      |                                                                              \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[71.837414] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverTCP::connect(const char*, _u32, _u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.840274] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2312:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflag\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.840921] (rplidar_ros) StderrLine: {'line': b' 2312 | u_result RPlidarDriverTCP::connect(const char * ipStr, _u32 port, \x1b[01;35m\x1b[K_u32 flag\x1b[m\x1b[K)\n'}
+[71.841422] (rplidar_ros) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~~^~~~\x1b[m\x1b[K\n'}
+[71.861208] (-) TimerEvent: {}
+[71.925247] (rplidar_ros) StderrLine: {'line': b'/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::ascendScanData_(TNode*, size_t) [with TNode = _rplidar_response_measurement_node_t; u_result = unsigned int; size_t = long unsigned int]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.925915] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2025:64:\x1b[m\x1b[K   required from here\n'}
+[71.926327] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1991:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of unsigned expression in \xe2\x80\x98\x1b[01m\x1b[K>= 0\x1b[m\x1b[K\xe2\x80\x99 is always true [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits\x07-Wtype-limits\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.926721] (rplidar_ros) StderrLine: {'line': b' 1991 |     for (i = count - 1; \x1b[01;35m\x1b[Ki >= 0\x1b[m\x1b[K; i--) {\n'}
+[71.927087] (rplidar_ros) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~^~~~\x1b[m\x1b[K\n'}
+[71.927678] (rplidar_ros) StderrLine: {'line': b'/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Ku_result rp::standalone::rplidar::ascendScanData_(TNode*, size_t) [with TNode = rplidar_response_measurement_node_hq_t; u_result = unsigned int; size_t = long unsigned int]\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[71.928095] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2030:67:\x1b[m\x1b[K   required from here\n'}
+[71.928520] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:1991:27:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of unsigned expression in \xe2\x80\x98\x1b[01m\x1b[K>= 0\x1b[m\x1b[K\xe2\x80\x99 is always true [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits\x07-Wtype-limits\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[71.961389] (-) TimerEvent: {}
+[72.062103] (-) TimerEvent: {}
+[72.146116] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::standalone::rplidar::RPlidarDriverImplCommon::startMotor()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[72.146726] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/rplidar_driver.cpp:2225:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcontrol reaches end of non-void function [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[72.147129] (rplidar_ros) StderrLine: {'line': b' 2225 | \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[72.147482] (rplidar_ros) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[72.162298] (-) TimerEvent: {}
+[72.263223] (-) TimerEvent: {}
+[72.364045] (-) TimerEvent: {}
+[72.464790] (-) TimerEvent: {}
+[72.565634] (-) TimerEvent: {}
+[72.666410] (-) TimerEvent: {}
+[72.767180] (-) TimerEvent: {}
+[72.868128] (-) TimerEvent: {}
+[72.969158] (-) TimerEvent: {}
+[73.069948] (-) TimerEvent: {}
+[73.116697] (rplidar_ros) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/sdk/src/arch/linux/net_socket.cpp.o\x1b[0m\n'}
+[73.170118] (-) TimerEvent: {}
+[73.270780] (-) TimerEvent: {}
+[73.371549] (-) TimerEvent: {}
+[73.472214] (-) TimerEvent: {}
+[73.572917] (-) TimerEvent: {}
+[73.673597] (-) TimerEvent: {}
+[73.774278] (-) TimerEvent: {}
+[73.874943] (-) TimerEvent: {}
+[73.975610] (-) TimerEvent: {}
+[74.076390] (-) TimerEvent: {}
+[74.177247] (-) TimerEvent: {}
+[74.278003] (-) TimerEvent: {}
+[74.378729] (-) TimerEvent: {}
+[74.479493] (-) TimerEvent: {}
+[74.580323] (-) TimerEvent: {}
+[74.681071] (-) TimerEvent: {}
+[74.781827] (-) TimerEvent: {}
+[74.882536] (-) TimerEvent: {}
+[74.957812] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[74.958514] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[74.959053] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[74.959848] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_protocol.h:59:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[74.960646] (rplidar_ros) StderrLine: {'line': b'   59 |     _u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[74.961348] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[74.961804] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[74.962233] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/sdkcommon.h:48\x1b[m\x1b[K,\n'}
+[74.962889] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[74.963484] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_cmd.h:260:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[74.964006] (rplidar_ros) StderrLine: {'line': b'  260 |     _u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[74.967314] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[74.982730] (-) TimerEvent: {}
+[75.000171] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::arch::net::StreamSocketImpl::send(const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[75.000848] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:438:17:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[75.001355] (rplidar_ros) StderrLine: {'line': b'  438 |         if (\x1b[01;35m\x1b[Kans == (int)len\x1b[m\x1b[K) {\n'}
+[75.001738] (rplidar_ros) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[75.010162] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/arch/linux/arch_linux.h:42\x1b[m\x1b[K,\n'}
+[75.010762] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/src/sdkcommon.h:40\x1b[m\x1b[K,\n'}
+[75.011168] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:10\x1b[m\x1b[K:\n'}
+[75.011545] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual u_result rp::arch::net::DGramSocketImpl::sendTo(const rp::net::SocketAddress&, const void*, size_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[75.011933] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_socket.cpp:726:24:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} and \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[75.012558] (rplidar_ros) StderrLine: {'line': b'  726 |             assert(\x1b[01;35m\x1b[Kans == (int)len\x1b[m\x1b[K);\n'}
+[75.013018] (rplidar_ros) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[75.082923] (-) TimerEvent: {}
+[75.183677] (-) TimerEvent: {}
+[75.284414] (-) TimerEvent: {}
+[75.385256] (-) TimerEvent: {}
+[75.486035] (-) TimerEvent: {}
+[75.586866] (-) TimerEvent: {}
+[75.592584] (rplidar_ros) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition_node.dir/sdk/src/arch/linux/net_serial.cpp.o\x1b[0m\n'}
+[75.687088] (-) TimerEvent: {}
+[75.787811] (-) TimerEvent: {}
+[75.888594] (-) TimerEvent: {}
+[75.989341] (-) TimerEvent: {}
+[76.090064] (-) TimerEvent: {}
+[76.190856] (-) TimerEvent: {}
+[76.291780] (-) TimerEvent: {}
+[76.392445] (-) TimerEvent: {}
+[76.493136] (-) TimerEvent: {}
+[76.593885] (-) TimerEvent: {}
+[76.694675] (-) TimerEvent: {}
+[76.795490] (-) TimerEvent: {}
+[76.896232] (-) TimerEvent: {}
+[76.997036] (-) TimerEvent: {}
+[77.097779] (-) TimerEvent: {}
+[77.198607] (-) TimerEvent: {}
+[77.299457] (-) TimerEvent: {}
+[77.400431] (-) TimerEvent: {}
+[77.501338] (-) TimerEvent: {}
+[77.602809] (-) TimerEvent: {}
+[77.703596] (-) TimerEvent: {}
+[77.804559] (-) TimerEvent: {}
+[77.905430] (-) TimerEvent: {}
+[77.915694] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool rp::arch::net::raw_serial::open(const char*, uint32_t, uint32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[77.916318] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:97:74:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[77.916842] (rplidar_ros) StderrLine: {'line': b'   97 | bool raw_serial::open(const char * portname, uint32_t baudrate, \x1b[01;35m\x1b[Kuint32_t flags\x1b[m\x1b[K)\n'}
+[77.917239] (rplidar_ros) StderrLine: {'line': b'      |                                                                 \x1b[01;35m\x1b[K~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[77.917887] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rp::arch::net::raw_serial::flush(_u32)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[77.918635] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:281:30:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kflags\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[77.919312] (rplidar_ros) StderrLine: {'line': b'  281 | void raw_serial::flush( \x1b[01;35m\x1b[K_u32 flags\x1b[m\x1b[K)\n'}
+[77.919693] (rplidar_ros) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~~~~~^~~~~\x1b[m\x1b[K\n'}
+[77.920086] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforsent(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[77.920449] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:286:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[77.920925] (rplidar_ros) StderrLine: {'line': b'  286 | int raw_serial::waitforsent(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[77.921278] (rplidar_ros) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[77.921622] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int rp::arch::net::raw_serial::waitforrecv(_u32, size_t*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[77.921985] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/sdk/src/arch/linux/net_serial.cpp:292:34:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktimeout\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[77.922362] (rplidar_ros) StderrLine: {'line': b'  292 | int raw_serial::waitforrecv(\x1b[01;35m\x1b[K_u32 timeout\x1b[m\x1b[K, size_t * returned_size)\n'}
+[77.922832] (rplidar_ros) StderrLine: {'line': b'      |                             \x1b[01;35m\x1b[K~~~~~^~~~~~~\x1b[m\x1b[K\n'}
+[78.005633] (-) TimerEvent: {}
+[78.106378] (-) TimerEvent: {}
+[78.207276] (-) TimerEvent: {}
+[78.303479] (rplidar_ros) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library librplidar_composition_node.so\x1b[0m\n'}
+[78.307444] (-) TimerEvent: {}
+[78.408375] (-) TimerEvent: {}
+[78.509565] (-) TimerEvent: {}
+[78.610909] (-) TimerEvent: {}
+[78.711803] (-) TimerEvent: {}
+[78.812679] (-) TimerEvent: {}
+[78.913686] (-) TimerEvent: {}
+[79.014707] (-) TimerEvent: {}
+[79.115735] (-) TimerEvent: {}
+[79.216582] (-) TimerEvent: {}
+[79.317290] (-) TimerEvent: {}
+[79.417991] (-) TimerEvent: {}
+[79.518743] (-) TimerEvent: {}
+[79.619521] (-) TimerEvent: {}
+[79.651970] (rplidar_ros) StdoutLine: {'line': b'[ 77%] Built target rplidar_composition_node\n'}
+[79.719688] (-) TimerEvent: {}
+[79.748593] (rplidar_ros) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/rplidar_composition.dir/src/standalone_rplidar.cpp.o\x1b[0m\n'}
+[79.819865] (-) TimerEvent: {}
+[79.920569] (-) TimerEvent: {}
+[80.021249] (-) TimerEvent: {}
+[80.121904] (-) TimerEvent: {}
+[80.222621] (-) TimerEvent: {}
+[80.323361] (-) TimerEvent: {}
+[80.424038] (-) TimerEvent: {}
+[80.524859] (-) TimerEvent: {}
+[80.625615] (-) TimerEvent: {}
+[80.726405] (-) TimerEvent: {}
+[80.827095] (-) TimerEvent: {}
+[80.927733] (-) TimerEvent: {}
+[81.028506] (-) TimerEvent: {}
+[81.129199] (-) TimerEvent: {}
+[81.229891] (-) TimerEvent: {}
+[81.330698] (-) TimerEvent: {}
+[81.431426] (-) TimerEvent: {}
+[81.532089] (-) TimerEvent: {}
+[81.632836] (-) TimerEvent: {}
+[81.733533] (-) TimerEvent: {}
+[81.834248] (-) TimerEvent: {}
+[81.838471] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/standalone_rplidar.cpp:16\x1b[m\x1b[K:\n'}
+[81.839644] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:50:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K"M_PI" redefined\n'}
+[81.840175] (rplidar_ros) StderrLine: {'line': b'   50 | #define M_PI 3.1415926535897932384626433832795\n'}
+[81.840722] (rplidar_ros) StderrLine: {'line': b'      | \n'}
+[81.841199] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/cmath:45\x1b[m\x1b[K,\n'}
+[81.841654] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/moving_average_statistics/types.hpp:18\x1b[m\x1b[K,\n'}
+[81.842112] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:24\x1b[m\x1b[K,\n'}
+[81.842547] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23\x1b[m\x1b[K,\n'}
+[81.842947] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50\x1b[m\x1b[K,\n'}
+[81.843335] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25\x1b[m\x1b[K,\n'}
+[81.843720] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[81.844097] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[81.844728] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[81.845157] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[81.845627] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[81.846033] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[81.846405] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[81.846774] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:34\x1b[m\x1b[K,\n'}
+[81.847218] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/standalone_rplidar.cpp:16\x1b[m\x1b[K:\n'}
+[81.847633] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/math.h:1151:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthis is the location of the previous definition\n'}
+[81.848022] (rplidar_ros) StderrLine: {'line': b' 1151 | # define M_PI           3.14159265358979323846  /* pi */\n'}
+[81.848395] (rplidar_ros) StderrLine: {'line': b'      | \n'}
+[81.934452] (-) TimerEvent: {}
+[82.035202] (-) TimerEvent: {}
+[82.136095] (-) TimerEvent: {}
+[82.236848] (-) TimerEvent: {}
+[82.337590] (-) TimerEvent: {}
+[82.438356] (-) TimerEvent: {}
+[82.539134] (-) TimerEvent: {}
+[82.639987] (-) TimerEvent: {}
+[82.740882] (-) TimerEvent: {}
+[82.841586] (-) TimerEvent: {}
+[82.942358] (-) TimerEvent: {}
+[83.043129] (-) TimerEvent: {}
+[83.143937] (-) TimerEvent: {}
+[83.244677] (-) TimerEvent: {}
+[83.345460] (-) TimerEvent: {}
+[83.446283] (-) TimerEvent: {}
+[83.547049] (-) TimerEvent: {}
+[83.647952] (-) TimerEvent: {}
+[83.748993] (-) TimerEvent: {}
+[83.849875] (-) TimerEvent: {}
+[83.950626] (-) TimerEvent: {}
+[84.051400] (-) TimerEvent: {}
+[84.152149] (-) TimerEvent: {}
+[84.252984] (-) TimerEvent: {}
+[84.353864] (-) TimerEvent: {}
+[84.454602] (-) TimerEvent: {}
+[84.555635] (-) TimerEvent: {}
+[84.656440] (-) TimerEvent: {}
+[84.757219] (-) TimerEvent: {}
+[84.857989] (-) TimerEvent: {}
+[84.958770] (-) TimerEvent: {}
+[85.059569] (-) TimerEvent: {}
+[85.160330] (-) TimerEvent: {}
+[85.261168] (-) TimerEvent: {}
+[85.361972] (-) TimerEvent: {}
+[85.462707] (-) TimerEvent: {}
+[85.563496] (-) TimerEvent: {}
+[85.664205] (-) TimerEvent: {}
+[85.764966] (-) TimerEvent: {}
+[85.865721] (-) TimerEvent: {}
+[85.966462] (-) TimerEvent: {}
+[86.067221] (-) TimerEvent: {}
+[86.168100] (-) TimerEvent: {}
+[86.268865] (-) TimerEvent: {}
+[86.369617] (-) TimerEvent: {}
+[86.470352] (-) TimerEvent: {}
+[86.571109] (-) TimerEvent: {}
+[86.671877] (-) TimerEvent: {}
+[86.772629] (-) TimerEvent: {}
+[86.873328] (-) TimerEvent: {}
+[86.974083] (-) TimerEvent: {}
+[87.074830] (-) TimerEvent: {}
+[87.175631] (-) TimerEvent: {}
+[87.276389] (-) TimerEvent: {}
+[87.377152] (-) TimerEvent: {}
+[87.477898] (-) TimerEvent: {}
+[87.578672] (-) TimerEvent: {}
+[87.679427] (-) TimerEvent: {}
+[87.780262] (-) TimerEvent: {}
+[87.881035] (-) TimerEvent: {}
+[87.981774] (-) TimerEvent: {}
+[88.082547] (-) TimerEvent: {}
+[88.183278] (-) TimerEvent: {}
+[88.284103] (-) TimerEvent: {}
+[88.384853] (-) TimerEvent: {}
+[88.485598] (-) TimerEvent: {}
+[88.586405] (-) TimerEvent: {}
+[88.687151] (-) TimerEvent: {}
+[88.788178] (-) TimerEvent: {}
+[88.889033] (-) TimerEvent: {}
+[88.989805] (-) TimerEvent: {}
+[89.090554] (-) TimerEvent: {}
+[89.191341] (-) TimerEvent: {}
+[89.292170] (-) TimerEvent: {}
+[89.393027] (-) TimerEvent: {}
+[89.493774] (-) TimerEvent: {}
+[89.594517] (-) TimerEvent: {}
+[89.695256] (-) TimerEvent: {}
+[89.703691] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:39\x1b[m\x1b[K,\n'}
+[89.704333] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:41\x1b[m\x1b[K,\n'}
+[89.704844] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/standalone_rplidar.cpp:16\x1b[m\x1b[K:\n'}
+[89.705496] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_protocol.h:59:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[89.705907] (rplidar_ros) StderrLine: {'line': b'   59 |     _u8 data[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[89.706273] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[89.706614] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar.h:40\x1b[m\x1b[K,\n'}
+[89.706949] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:41\x1b[m\x1b[K,\n'}
+[89.707279] (rplidar_ros) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/standalone_rplidar.cpp:16\x1b[m\x1b[K:\n'}
+[89.707637] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/./sdk/include/rplidar_cmd.h:260:18:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[KISO C++ forbids zero-size array \xe2\x80\x98\x1b[01m\x1b[Kpayload\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[89.708042] (rplidar_ros) StderrLine: {'line': b'  260 |     _u8  payload[\x1b[01;35m\x1b[K0\x1b[m\x1b[K];\n'}
+[89.708390] (rplidar_ros) StderrLine: {'line': b'      |                  \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[89.795472] (-) TimerEvent: {}
+[89.896400] (-) TimerEvent: {}
+[89.997262] (-) TimerEvent: {}
+[90.098015] (-) TimerEvent: {}
+[90.198879] (-) TimerEvent: {}
+[90.299705] (-) TimerEvent: {}
+[90.400508] (-) TimerEvent: {}
+[90.501222] (-) TimerEvent: {}
+[90.601959] (-) TimerEvent: {}
+[90.702749] (-) TimerEvent: {}
+[90.803493] (-) TimerEvent: {}
+[90.904275] (-) TimerEvent: {}
+[91.005131] (-) TimerEvent: {}
+[91.105886] (-) TimerEvent: {}
+[91.206609] (-) TimerEvent: {}
+[91.251036] (rplidar_ros) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/src/standalone_rplidar.cpp:16\x1b[m\x1b[K:\n'}
+[91.251869] (rplidar_ros) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hoa_ws/Desktop/robot_ws/src/rplidar_ros2/include/rplidar_node.hpp:76:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kfloat rplidar_ros::getAngle(const rplidar_response_measurement_node_hq_t&)\x1b[m\x1b[K\xe2\x80\x99 defined but not used [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function\x07-Wunused-function\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[91.252815] (rplidar_ros) StderrLine: {'line': b'   76 | static float \x1b[01;35m\x1b[KgetAngle\x1b[m\x1b[K(const rplidar_response_measurement_node_hq_t & node)\n'}
+[91.253966] (rplidar_ros) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[91.306850] (-) TimerEvent: {}
+[91.407589] (-) TimerEvent: {}
+[91.508372] (-) TimerEvent: {}
+[91.609230] (-) TimerEvent: {}
+[91.710067] (-) TimerEvent: {}
+[91.729367] (rplidar_ros) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable rplidar_composition\x1b[0m\n'}
+[91.810301] (-) TimerEvent: {}
+[91.911302] (-) TimerEvent: {}
+[92.012409] (-) TimerEvent: {}
+[92.113700] (-) TimerEvent: {}
+[92.214566] (-) TimerEvent: {}
+[92.315555] (-) TimerEvent: {}
+[92.416592] (-) TimerEvent: {}
+[92.517414] (-) TimerEvent: {}
+[92.618409] (-) TimerEvent: {}
+[92.665631] (rplidar_ros) StdoutLine: {'line': b'[100%] Built target rplidar_composition\n'}
+[92.714377] (rplidar_ros) CommandEnded: {'returncode': 0}
+[92.718443] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'install'}
+[92.718729] (-) TimerEvent: {}
+[92.720070] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros'], 'cwd': '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hoa_ws'), ('SSH_CLIENT', '10.42.0.1 38552 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib:/home/hoa_ws/Desktop/robot_ws/install/serial/lib:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hoa_ws'), ('OLDPWD', '/home/hoa_ws/Desktop/robot_ws/src'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hoa_ws'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '4'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/hoa_ws/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '1'), ('AMENT_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/hoa_ws/Desktop/robot_ws/build/rplidar_ros'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.42.0.1 38552 10.42.0.91 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino:/home/hoa_ws/Desktop/robot_ws/install/serial:/home/hoa_ws/Desktop/robot_ws/install/rplidar_ros:/home/hoa_ws/Desktop/robot_ws/install/articubot_one:/opt/ros/humble')]), 'shell': False}
+[92.758018] (rplidar_ros) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[92.761470] (rplidar_ros) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[92.764310] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition\n'}
+[92.805659] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar.launch.py\n'}
+[92.819133] (-) TimerEvent: {}
+[92.846860] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a3.launch.py\n'}
+[92.886108] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1.launch.py\n'}
+[92.919467] (-) TimerEvent: {}
+[92.922023] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/rplidar_s1_tcp.launch.py\n'}
+[92.962473] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/test_rplidar_a3.launch.py\n'}
+[93.003695] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar.launch.py\n'}
+[93.019615] (-) TimerEvent: {}
+[93.039325] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a3.launch.py\n'}
+[93.072330] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1.launch.py\n'}
+[93.107342] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_s1_tcp.launch.py\n'}
+[93.119831] (-) TimerEvent: {}
+[93.152019] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/rviz/rplidar.rviz\n'}
+[93.198292] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib/librplidar_composition_node.so\n'}
+[93.220026] (-) TimerEvent: {}
+[93.240625] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/include/rplidar_node.hpp\n'}
+[93.277840] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/include/visibility.h\n'}
+[93.320196] (-) TimerEvent: {}
+[93.323221] (rplidar_ros) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/lib/rplidar_ros/rplidar_composition\n'}
+[93.325173] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros\n'}
+[93.369492] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros\n'}
+[93.409666] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh\n'}
+[93.420451] (-) TimerEvent: {}
+[93.448883] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv\n'}
+[93.487342] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/environment/path.sh\n'}
+[93.520704] (-) TimerEvent: {}
+[93.525032] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/environment/path.dsv\n'}
+[93.561380] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/local_setup.bash\n'}
+[93.598728] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/local_setup.sh\n'}
+[93.620877] (-) TimerEvent: {}
+[93.636951] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/local_setup.zsh\n'}
+[93.674465] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/local_setup.dsv\n'}
+[93.707862] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/package.dsv\n'}
+[93.721077] (-) TimerEvent: {}
+[93.746278] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros\n'}
+[93.786124] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/ament_index/resource_index/rclcpp_components/rplidar_ros\n'}
+[93.821403] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[93.821996] (-) TimerEvent: {}
+[93.857828] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[93.894645] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake\n'}
+[93.922265] (-) TimerEvent: {}
+[93.931925] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake\n'}
+[93.967876] (rplidar_ros) StdoutLine: {'line': b'-- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/rplidar_ros/share/rplidar_ros/package.xml\n'}
+[94.017222] (rplidar_ros) CommandEnded: {'returncode': 0}
+[94.026677] (-) TimerEvent: {}
+[94.127310] (-) TimerEvent: {}
+[94.154821] (rplidar_ros) JobEnded: {'identifier': 'rplidar_ros', 'rc': 0}
+[94.160493] (-) EventReactorShutdown: {}

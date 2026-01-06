@@ -1,0 +1,82 @@
+[0.109s] Invoking command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/hoa_ws/Desktop/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino
+[0.511s] -- The CXX compiler identification is GNU 11.4.0
+[0.634s] -- Detecting CXX compiler ABI info
+[1.450s] -- Detecting CXX compiler ABI info - done
+[1.485s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.488s] -- Detecting CXX compile features
+[1.490s] -- Detecting CXX compile features - done
+[1.602s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.981s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.834s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.327s] -- Found hardware_interface: 2.52.2 (/opt/ros/humble/share/hardware_interface/cmake)
+[5.025s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.113s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.255s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.452s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.649s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.507s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[10.684s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[11.088s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[12.333s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[12.398s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[12.653s] -- Found FastRTPS: /opt/ros/humble/include  
+[12.704s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[12.837s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[13.157s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[13.725s] -- Looking for C++ include pthread.h
+[16.729s] -- Looking for C++ include pthread.h - found
+[16.731s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[18.483s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[18.519s] -- Found Threads: TRUE  
+[20.035s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[22.717s] -- Configuring done
+[23.196s] -- Generating done
+[23.312s] -- Build files have been written to: /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino
+[23.393s] Invoked command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/hoa_ws/Desktop/robot_ws/src/diffdrive_arduino -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino
+[23.396s] Invoking command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino -- -j4 -l4
+[24.196s] [ 50%] [32mBuilding CXX object CMakeFiles/diffdrive_arduino.dir/hardware/diffbot_system.cpp.o[0m
+[52.536s] [100%] [32m[1mLinking CXX shared library libdiffdrive_arduino.so[0m
+[54.162s] [100%] Built target diffdrive_arduino
+[54.224s] Invoked command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino -- -j4 -l4
+[54.236s] Invoking command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino
+[54.280s] -- Install configuration: ""
+[54.287s] -- Execute custom install script
+[54.293s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino//diffdrive_arduino.xml
+[54.370s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/arduino_comms.hpp
+[54.443s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/diffbot_system.hpp
+[54.496s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/visibility_control.h
+[54.542s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/include/diffdrive_arduino/diffdrive_arduino/wheel.hpp
+[54.717s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/view_robot.launch.py
+[54.784s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/ros2_control/diffbot.ros2_control.xacro
+[54.851s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.materials.xacro
+[54.912s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot.urdf.xacro
+[54.980s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/urdf/diffbot_description.urdf.xacro
+[55.065s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot.rviz
+[55.105s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/rviz/diffbot_view.rviz
+[55.169s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/launch/diffbot.launch.py
+[55.214s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/config/diffbot_controllers.yaml
+[55.264s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.sh
+[55.329s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/library_path.dsv
+[55.398s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/package_run_dependencies/diffdrive_arduino
+[55.471s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/parent_prefix_path/diffdrive_arduino
+[55.529s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.sh
+[55.601s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/ament_prefix_path.dsv
+[55.658s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.sh
+[55.717s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/environment/path.dsv
+[55.764s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.bash
+[55.819s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.sh
+[55.865s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.zsh
+[55.915s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/local_setup.dsv
+[55.983s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.dsv
+[56.032s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/packages/diffdrive_arduino
+[56.083s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/diffdrive_arduino
+[56.156s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_targets-extras.cmake
+[56.254s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/ament_cmake_export_dependencies-extras.cmake
+[56.339s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig.cmake
+[56.403s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/diffdrive_arduinoConfig-version.cmake
+[56.455s] -- Symlinking: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/package.xml
+[56.554s] -- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so
+[56.555s] -- Set runtime path of "/home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/lib/libdiffdrive_arduino.so" to ""
+[56.556s] -- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport.cmake
+[56.564s] -- Installing: /home/hoa_ws/Desktop/robot_ws/install/diffdrive_arduino/share/diffdrive_arduino/cmake/export_diffdrive_arduinoExport-noconfig.cmake
+[56.581s] Invoked command in '/home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/hoa_ws/Desktop/robot_ws/build/diffdrive_arduino
